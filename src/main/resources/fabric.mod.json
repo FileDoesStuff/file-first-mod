@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "file-mod",
+	"version": "${version}",
+	"name": "File Mod",
+	"description": "This is my first minecraft mod im hoping to learn alot along the way",
+	"authors": [
+		"FileDoesStuff"
+	],
+	"contact": {
+		"homepage": "https://com.FilDoesStuff/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/file-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.filedoesstuff.filemod.FileMod"
+		],
+		"fabric-datagen": [
+			"com.filedoesstuff.filemod.FileModDataGenerator"
+		],
+		"client": [
+			"com.filedoesstuff.filemod.FileModClient"
+		]
+	},
+	"mixins": [
+		"file-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
